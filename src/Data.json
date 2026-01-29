@@ -1,0 +1,228 @@
+{
+  "model": {
+    "id": "elroq",
+    "brand": "skoda",
+    "name": "Elroq",
+    "year": 2026,
+    "type": "electric_suv"
+  },
+
+  "variants": [
+    {
+      "id": "elroq_rs",
+      "name": "RS",
+      "basePriceCZK": 1269000,
+      "powertrain": {
+        "drive": "AWD",
+        "powerKW": 250,
+        "batteryKWh": 79
+      },
+      "performance": {
+        "acceleration_0_100": 5.4,
+        "topSpeed": 180
+      }
+    }
+  ],
+
+  "options": {
+    "paintColors": {
+      "standard": [
+        {
+          "id": "BLACK_MAGIC",
+          "name": "Černá Magic metalíza",
+          "type": "metallic",
+          "priceCZK": 18000
+        },
+        {
+          "id": "GRAPHITE_GREY",
+          "name": "Šedá Graphite metalíza",
+          "type": "metallic",
+          "priceCZK": 18000
+        },
+        {
+          "id": "ENERGY_BLUE",
+          "name": "Modrá Energy",
+          "type": "solid",
+          "priceCZK": 0
+        },
+        {
+          "id": "STEEL_GREY",
+          "name": "Šedá Steel",
+          "type": "solid",
+          "priceCZK": 0
+        },
+        {
+          "id": "VELVET_RED",
+          "name": "Červená Velvet metalíza",
+          "type": "premium_metallic",
+          "priceCZK": 32000
+        },
+        {
+          "id": "MOON_WHITE",
+          "name": "Bílá Moon metalíza",
+          "type": "metallic",
+          "priceCZK": 18000
+        },
+        {
+          "id": "TIMIANO_GREEN",
+          "name": "Zelená Timiano",
+          "type": "solid",
+          "priceCZK": 0
+        },
+        {
+          "id": "RACE_BLUE",
+          "name": "Modrá Race metalíza",
+          "type": "metallic",
+          "priceCZK": 18000
+        },
+        {
+          "id": "MAMBA_GREEN",
+          "name": "Zelená Mamba",
+          "type": "special",
+          "priceCZK": 25000
+        },
+        {
+          "id": "SMOKEY_DIAMOND_SILVER",
+          "name": "Stříbrná Smokey Diamond metalíza",
+          "type": "metallic",
+          "priceCZK": 18000
+        }
+      ],
+
+      "colorConcept": [
+        {
+          "id": "STEEL_BLACK_CC",
+          "name": "Šedá Steel / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "STEEL_GREY",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "GRAPHITE_BLACK_CC",
+          "name": "Šedá Graphite / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "GRAPHITE_GREY",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "MAMBA_BLACK_CC",
+          "name": "Zelená Mamba / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "MAMBA_GREEN",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "TIMIANO_BLACK_CC",
+          "name": "Zelená Timiano / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "TIMIANO_GREEN",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "VELVET_BLACK_CC",
+          "name": "Červená Velvet / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "VELVET_RED",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "MOON_BLACK_CC",
+          "name": "Bílá Moon / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "MOON_WHITE",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "RACE_BLACK_CC",
+          "name": "Modrá Race / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "RACE_BLUE",
+          "secondaryColorId": "BLACK_MAGIC"
+        },
+        {
+          "id": "SMOKEY_BLACK_CC",
+          "name": "Stříbrná Smokey Diamond / Černá Magic metalíza",
+          "priceCZK": 45000,
+          "primaryColorId": "SMOKEY_DIAMOND_SILVER",
+          "secondaryColorId": "BLACK_MAGIC"
+        }
+      ]
+    }
+  },
+
+  "wheels": [
+    {
+      "id": "RS20",
+      "name": "RS 20\" Aero",
+      "size": 20,
+      "priceCZK": 0
+    },
+    {
+      "id": "RS21",
+      "name": "RS 21\" Vision",
+      "size": 21,
+      "priceCZK": 45000
+    }
+  ],
+
+  "interiors": [
+    {
+      "id": "ZH",
+      "name": "RS Lounge",
+      "material": "alcantara",
+      "color": "black_green",
+      "priceCZK": 0
+    },
+    {
+      "id": "ZK",
+      "name": "RS Suite",
+      "material": "leather",
+      "color": "black",
+      "priceCZK": 35000
+    }
+  ],
+
+  "packages": [
+    {
+      "id": "tech_pack",
+      "name": "Technology Package",
+      "priceCZK": 65000,
+      "features": [
+        "head_up_display",
+        "area_view_camera",
+        "adaptive_cruise_assist"
+      ]
+    },
+    {
+      "id": "comfort_pack",
+      "name": "Comfort Package",
+      "priceCZK": 42000,
+      "features": [
+        "seat_ventilation",
+        "massage_seats",
+        "three_zone_climatronic"
+      ]
+    }
+  ],
+
+  "constraints": {
+    "wheelColorCompatibility": {
+      "RS21": ["K4K4", "9E9E"]
+    },
+    "packageDependencies": {
+      "tech_pack": [],
+      "comfort_pack": []
+    },
+    "exclusiveToVariant": {
+      "RS21": ["elroq_rs"]
+    }
+  },
+
+  "defaults": {
+    "variantId": "elroq_rs",
+    "colorId": "F8F8",
+    "wheelId": "RS20",
+    "interiorId": "ZH",
+    "packages": []
+  }
+}
